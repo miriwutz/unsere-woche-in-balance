@@ -2444,6 +2444,7 @@
           <label><input type="radio" name="headacheSeverity" value="stark"> <span>Stark</span></label>
         </fieldset>
       </div>
+      <label class="headache-migraine-option"><input id="headacheMigraine" type="checkbox"> <span>Migräne</span></label>
       <fieldset class="headache-triggers"><legend>Besondere Vorkommnisse (optional)</legend>
         <label><input type="checkbox" name="headacheTrigger" value="Mehrarbeit"> Mehrarbeit</label>
         <label><input type="checkbox" name="headacheTrigger" value="Beginn des Zyklus"> Beginn des Zyklus</label>
@@ -2673,7 +2674,7 @@
       await loadScript("https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js");
     }
 
-    await loadScript("./app.js?v=207");
+    await loadScript("./app.js?v=208");
   })().catch(err => {
     console.error("App-Start fehlgeschlagen:", err);
   });
